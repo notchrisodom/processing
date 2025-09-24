@@ -1,0 +1,6 @@
+[submodule "Colors"]
+	path = Colors
+	url = https://github.com/notchrisodom/Colors.git
+[submodule "Digitize"]
+	path = Digitize
+	url = https://github.com/notchrisodom/Digitize.git
